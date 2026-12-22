@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="body" cx="45%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#F4F9EA"/>
+      <stop offset="0.6" stop-color="#DCEBC2"/>
+      <stop offset="1" stop-color="#C3DBA2"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7DB25F"/>
+      <stop offset="1" stop-color="#4E8A3E"/>
+    </linearGradient>
+    <g id="spark"><path d="M0 -26 C4 -6 6 -4 26 0 C6 4 4 6 0 26 C-4 6 -6 4 -26 0 C-6 -4 -4 -6 0 -26 Z"/></g>
+  </defs>
+  <defs><g id="mascot" stroke="#34452B" stroke-linejoin="round" stroke-linecap="round">
+    <!-- leaf -->
+    <path d="M226 770 C330 690 700 690 806 742 C720 812 360 830 226 770 Z" fill="url(#leaf)" stroke-width="12"/>
+    <path d="M262 768 C420 746 620 744 776 744" fill="none" stroke="#2F5E27" stroke-width="7" opacity=".7"/>
+    <!-- feet -->
+    <ellipse cx="430" cy="742" rx="46" ry="26" fill="#D3E5B6" stroke-width="12"/>
+    <ellipse cx="594" cy="742" rx="46" ry="26" fill="#D3E5B6" stroke-width="12"/>
+    <!-- body -->
+    <path d="M296 628 C290 430 380 318 512 318 C644 318 734 430 728 628 C724 716 640 742 512 742 C384 742 300 716 296 628 Z" fill="url(#body)" stroke-width="14"/>
+    <ellipse cx="450" cy="390" rx="64" ry="34" fill="#FFFFFF" opacity=".75" stroke="none" transform="rotate(-18 450 390)"/>
+    <g fill="#A8C887" stroke="none" opacity=".8">
+      <circle cx="600" cy="372" r="6"/><circle cx="640" cy="420" r="5"/><circle cx="380" cy="470" r="5"/>
+      <circle cx="668" cy="500" r="6"/><circle cx="350" cy="560" r="5"/><circle cx="560" cy="350" r="4"/>
+    </g>
+    <!-- face -->
+    <path d="M428 498 Q452 472 476 498" fill="none" stroke-width="15"/>
+    <path d="M548 498 Q572 472 596 498" fill="none" stroke-width="15"/>
+    <ellipse cx="402" cy="540" rx="34" ry="21" fill="#F3AE9C" stroke="none" opacity=".9"/>
+    <ellipse cx="622" cy="540" rx="34" ry="21" fill="#F3AE9C" stroke="none" opacity=".9"/>
+    <path d="M492 530 Q502 546 512 532 Q522 546 532 530" fill="none" stroke-width="11"/>
+    <!-- tablet with sync arrows -->
+    <rect x="420" y="568" width="184" height="134" rx="20" fill="#34452B" stroke-width="8"/>
+    <rect x="434" y="582" width="156" height="106" rx="10" fill="#EAF5DE" stroke="none"/>
+    <g fill="none" stroke="#4E8A3E" stroke-width="10">
+      <path d="M486 622 A30 30 0 0 1 542 616"/>
+      <path d="M538 650 A30 30 0 0 1 482 656"/>
+    </g>
+    <path d="M530 600 L552 618 L526 628 Z" fill="#4E8A3E" stroke="#4E8A3E" stroke-width="4"/>
+    <path d="M494 678 L472 660 L498 650 Z" fill="#4E8A3E" stroke="#4E8A3E" stroke-width="4"/>
+    <!-- hands -->
+    <ellipse cx="420" cy="648" rx="32" ry="27" fill="#D8E9BD" stroke-width="12"/>
+    <ellipse cx="604" cy="648" rx="32" ry="27" fill="#D8E9BD" stroke-width="12"/>
+    <!-- sparkles -->
+    <g fill="#E9B949" stroke="none">
+      <use href="#spark" transform="translate(292 380) scale(1.1)"/>
+      <use href="#spark" transform="translate(746 330) scale(.8)"/>
+      <use href="#spark" transform="translate(770 600) scale(.6)"/>
+    </g>
+    <g fill="#9CC37E" stroke="none"><circle cx="262" cy="520" r="9"/><circle cx="790" cy="470" r="8"/><circle cx="330" cy="300" r="6"/></g></defs>
+  </g>
+  <circle cx="512" cy="512" r="490" fill="#FFFFFF"/>
+  <circle cx="512" cy="512" r="470" fill="#F7F2E2" stroke="#3F6B3A" stroke-width="22"/>
+  <use href="#mascot" transform="translate(512 470) scale(.92) translate(-512 -540)"/>
+  <rect x="150" y="770" width="724" height="160" rx="80" fill="#3F6B3A" stroke="#FFFFFF" stroke-width="16"/>
+  <text x="512" y="886" text-anchor="middle" font-family="Hiragino Maru Gothic ProN, Hiragino Sans, sans-serif" font-weight="700" font-size="122" letter-spacing="4" fill="#FFF8E7" stroke="#FFF8E7" stroke-width="5" stroke-linejoin="round">アイチモチ</text>
+</svg>
