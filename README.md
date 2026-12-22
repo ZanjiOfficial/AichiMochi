@@ -1,22 +1,27 @@
-# Kechimochi
+# AichiMochi
 
-[![Test status](https://github.com/ZanjiOfficial/kechimochiIOS/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/ZanjiOfficial/kechimochiIOS/actions/workflows/test.yml)
+[![Test status](https://github.com/ZanjiOfficial/AichiMochi/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/ZanjiOfficial/AichiMochi/actions/workflows/test.yml)
 
 ---
 
 <p align="center">
-  <img src="public/logo.png" width="120" alt="Kechimochi Logo" />
+  <img src="public/logo.png" width="120" alt="AichiMochi Logo" />
 </p>
 
 <p align="center">
-  <em>A personal Japanese immersion tracker</em>
+  <em>A personal Japanese immersion tracker, on every device including iPhone and iPad</em>
 </p>
 
 ---
 
-## About this fork: AichiMochi
+## A fork of Kechimochi
 
-AichiMochi is a fork of [Morgawr/kechimochi](https://github.com/Morgawr/kechimochi). It keeps everything Kechimochi does and adds cloud sync that works the same way on every platform, including iPhone and iPad. The changes live on the [`firebase-sync`](https://github.com/ZanjiOfficial/kechimochiIOS/tree/firebase-sync) branch.
+AichiMochi is a fork of [Kechimochi](https://github.com/Morgawr/kechimochi) by Morgawr. I started it for two reasons:
+
+*   **I wanted to use it on my iPhone and iPad.** Kechimochi runs on desktop and Android, but has no iOS app.
+*   **I wanted better sync than Google Drive.** Kechimochi syncs through each user's Google Drive, which needs a separate Google sign-in setup per platform and has no path to iOS. AichiMochi syncs through its own accounts on Firebase instead, so the same sync works on every platform.
+
+Everything else Kechimochi does is kept. Credit for the tracker itself goes to Kechimochi and its contributors.
 
 ### What was added, and why
 
@@ -49,9 +54,9 @@ Status: Beta.
 
 ## Log and Visualize Your Japanese Immersion
 
-Kechimochi is a personal activity tracker built for those who learn Japanese through immersion. It provides a simple way to log time spent with native content, whether you are reading manga, watching anime, playing video games, or listening to podcasts.
+AichiMochi is a personal activity tracker built for those who learn Japanese through immersion. It provides a simple way to log time spent with native content, whether you are reading manga, watching anime, playing video games, or listening to podcasts.
 
-Designed with a local first philosophy, Kechimochi ensures that your data remains yours. It provides a focused interface to manage your media library, track your study habits, and keep ownership of your history without relying on external websites or cloud services.
+Designed with a local first philosophy, AichiMochi ensures that your data remains yours. It provides a focused interface to manage your media library, track your study habits, and keep ownership of your history without relying on external websites or cloud services.
 
 ## Core Features
 
@@ -105,7 +110,7 @@ Your logs are stored in local SQLite databases, giving you full control over you
 *   **Full Backup / Restore**: Save and restore the entire application state, including databases, settings, and covers.
 *   **Local First Storage**: Keep your data on your machine or your own server.
 
-We take data preservation seriously. Kechimochi is designed to keep your data local, ships with explicit backup and restore support, and uses cautious database versioning and migration rules to reduce the risk of accidental data loss during updates. Even so, you should still keep regular backups of anything you care about.
+We take data preservation seriously. AichiMochi is designed to keep your data local, ships with explicit backup and restore support, and uses cautious database versioning and migration rules to reduce the risk of accidental data loss during updates. Even so, you should still keep regular backups of anything you care about.
 
 ### Local HTTP API
 
@@ -120,17 +125,17 @@ See [HTTP API documentation](docs/http-api.md) for the full endpoint reference.
 
 ### Apps and Self-Hosted Web
 
-Kechimochi supports desktop and Android apps plus a self-hosted web mode powered by the same Rust backend. If you want a local native app, use the desktop or Android build. If you want to host it for yourself, you can run the bundled web server or the published Docker image.
+AichiMochi supports desktop, Android, iPhone and iPad apps plus a self-hosted web mode powered by the same Rust backend. If you want a local native app, use the desktop or Android build. If you want to host it for yourself, you can run the bundled web server or the published Docker image.
 
-The desktop app is the primary and most thoroughly tested way to use Kechimochi. The web mode is available as a best-effort option for self-hosting, but it has not been exercised as extensively as the desktop app.
+The desktop app is the primary and most thoroughly tested way to use AichiMochi. The web mode is available as a best-effort option for self-hosting, but it has not been exercised as extensively as the desktop app.
 
 ## Getting Started
 
-Kechimochi is built with Tauri for the app experience (desktop and Android) and also supports a self-hosted web deployment.
+AichiMochi is built with Tauri for the app experience (desktop, Android and iOS) and also supports a self-hosted web deployment.
 
 For details on how to run the software on developer builds (and contribute!) see the [Development.md](Development.md) document.
 
-Kechimochi is currently in beta. Core tracking, media management, analytics, import/export, and backup flows are implemented and working, but you should still expect active iteration and occasional rough edges as the app continues to evolve.
+AichiMochi is currently in beta. Core tracking, media management, analytics, import/export, and backup flows are implemented and working, but you should still expect active iteration and occasional rough edges as the app continues to evolve.
 
 If you want a beta release build, download it from the [GitHub Releases](https://github.com/Morgawr/kechimochi/releases) page.
 
@@ -205,7 +210,7 @@ This application has been developed with assistance from Large Language Model, u
 
 A lot of the code has not been manually verified by humans, however we do strive for a high level of quality by employing strict tests, development guard rails, and automated checks before merging the code.
 
-Kechimochi is built on a foundation of test suites and automated checks. We maintain unit tests for frontend and backend logic, along with an end to end (e2e) testing infrastructure. These automated systems run on every change to help prevent regressions and ensure that features remain stable as the project evolves.
+AichiMochi is built on a foundation of test suites and automated checks. We maintain unit tests for frontend and backend logic, along with an end to end (e2e) testing infrastructure. These automated systems run on every change to help prevent regressions and ensure that features remain stable as the project evolves.
 
 ## License
 
