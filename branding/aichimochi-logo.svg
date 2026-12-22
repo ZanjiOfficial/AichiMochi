@@ -31,15 +31,10 @@
     <ellipse cx="402" cy="540" rx="34" ry="21" fill="#F3AE9C" stroke="none" opacity=".9"/>
     <ellipse cx="622" cy="540" rx="34" ry="21" fill="#F3AE9C" stroke="none" opacity=".9"/>
     <path d="M492 530 Q502 546 512 532 Q522 546 532 530" fill="none" stroke-width="11"/>
-    <!-- tablet with sync arrows -->
+    <!-- tablet showing 愛知 -->
     <rect x="420" y="568" width="184" height="134" rx="20" fill="#34452B" stroke-width="8"/>
     <rect x="434" y="582" width="156" height="106" rx="10" fill="#EAF5DE" stroke="none"/>
-    <g fill="none" stroke="#4E8A3E" stroke-width="10">
-      <path d="M486 622 A30 30 0 0 1 542 616"/>
-      <path d="M538 650 A30 30 0 0 1 482 656"/>
-    </g>
-    <path d="M530 600 L552 618 L526 628 Z" fill="#4E8A3E" stroke="#4E8A3E" stroke-width="4"/>
-    <path d="M494 678 L472 660 L498 650 Z" fill="#4E8A3E" stroke="#4E8A3E" stroke-width="4"/>
+    <text x="512" y="652" text-anchor="middle" font-family="Hiragino Maru Gothic ProN, Hiragino Sans, sans-serif" font-weight="700" font-size="50" fill="#3F6B3A" stroke="#3F6B3A" stroke-width="2" stroke-linejoin="round">愛知</text>
     <!-- hands -->
     <ellipse cx="420" cy="648" rx="32" ry="27" fill="#D8E9BD" stroke-width="12"/>
     <ellipse cx="604" cy="648" rx="32" ry="27" fill="#D8E9BD" stroke-width="12"/>
@@ -49,8 +44,8 @@
       <use href="#spark" transform="translate(746 330) scale(.8)"/>
       <use href="#spark" transform="translate(770 600) scale(.6)"/>
     </g>
-    <g fill="#9CC37E" stroke="none"><circle cx="262" cy="520" r="9"/><circle cx="790" cy="470" r="8"/><circle cx="330" cy="300" r="6"/></g></defs>
-  </g>
+    <g fill="#9CC37E" stroke="none"><circle cx="262" cy="520" r="9"/><circle cx="790" cy="470" r="8"/><circle cx="330" cy="300" r="6"/></g>
+  </g></defs>
   <circle cx="512" cy="512" r="490" fill="#FFFFFF"/>
   <circle cx="512" cy="512" r="470" fill="#F7F2E2" stroke="#3F6B3A" stroke-width="22"/>
   <use href="#mascot" transform="translate(512 470) scale(.92) translate(-512 -540)"/>
