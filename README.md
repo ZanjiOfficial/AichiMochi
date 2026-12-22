@@ -137,25 +137,27 @@ For details on how to run the software on developer builds (and contribute!) see
 
 AichiMochi is currently in beta. Core tracking, media management, analytics, import/export, and backup flows are implemented and working, but you should still expect active iteration and occasional rough edges as the app continues to evolve.
 
-If you want a beta release build, download it from the [GitHub Releases](https://github.com/Morgawr/kechimochi/releases) page.
+If you want a beta release build, download it from the [GitHub Releases](https://github.com/ZanjiOfficial/AichiMochi/releases) page.
 
-If you want to test the latest in-progress development build without building it yourself, grab one of the workflow artifacts from [Publish Dev Artifacts](https://github.com/Morgawr/kechimochi/actions/workflows/publish.yml). Those builds are for testers and contributors, and they display a `DEV BUILD x.y.z-dev.<git-hash>` label in the UI.
+If you want to test the latest in-progress development build without building it yourself, grab one of the workflow artifacts from [Publish Dev Artifacts](https://github.com/ZanjiOfficial/AichiMochi/actions/workflows/publish.yml). Those builds are for testers and contributors, and they display a `DEV BUILD x.y.z-dev.<git-hash>` label in the UI.
 
 ### Docker (Self Hosted)
 
-Kechimochi web mode is available as a container image on GitHub Container Registry:
+AichiMochi web mode is available as a container image on GitHub Container Registry:
 
-*   `ghcr.io/morgawr/kechimochi:latest`
+*   `ghcr.io/zanjiofficial/aichimochi:latest`
+
+The `latest` tag is published with each tagged release. Until the first AichiMochi release, use a `dev-<commit>` tag from the [package page](https://github.com/ZanjiOfficial/AichiMochi/pkgs/container/aichimochi) instead; those are built from every push to `main`.
 
 Run with Docker:
 
 ```bash
 docker run -d \
-  --name kechimochi \
+  --name aichimochi \
   -p 3000:3000 \
-  -v /path/to/kechimochi-data:/data \
+  -v /path/to/aichimochi-data:/data \
   -e TZ=UTC \
-  ghcr.io/morgawr/kechimochi:latest
+  ghcr.io/zanjiofficial/aichimochi:latest
 ```
 
 Then open `http://<your-server-ip>:3000`.
@@ -168,9 +170,9 @@ The web deployment is still a best-effort option. If you want the most tested an
 
 ```yaml
 services:
-  kechimochi:
-    image: ghcr.io/morgawr/kechimochi:latest
-    container_name: kechimochi
+  aichimochi:
+    image: ghcr.io/zanjiofficial/aichimochi:latest
+    container_name: aichimochi
     restart: unless-stopped
     ports:
       - "3000:3000"
@@ -180,7 +182,7 @@ services:
       PORT: 3000
       HOST: 0.0.0.0
     volumes:
-      - /path/to/kechimochi-data:/data
+      - /path/to/aichimochi-data:/data
 ```
 
 > **Volume permissions:** The container runs as uid/gid `10001` by default. If your host path is owned by a different user (e.g. TrueNAS/Unraid systems where the `apps` user is uid `568`), add a `user:` override so the container can write to the volume:
